@@ -1,0 +1,5 @@
+{
+  "singleTodo": "Buy groceries",
+  "multipleTodos": ["Task 1", "Task 2", "Task 3"],
+  "editedTodo": "Updated task"
+}
